@@ -1,0 +1,4 @@
+2026-03-25 19:04:52,881 - job_application_system - INFO - Created default template: default.txt
+2026-03-25 19:04:52,883 - job_application_system - INFO - Created default template: fintech.txt
+2026-03-25 19:04:52,884 - job_application_system - INFO - Created default template: blockchain.txt
+2026-03-25 19:04:52,886 - job_application_system - INFO - Created default template: followup.txt

@@ -1,0 +1,17 @@
+Dear Hiring Manager,
+
+I am writing to express my interest in the $job_title position at $company_name. My experience in blockchain development and Web3 technologies aligns well with the requirements of this role.
+
+My relevant experience includes:
+• Building decentralized crypto escrow systems using smart contracts
+• Developing backends for centralized crypto exchanges
+• Working with Solidity, Rust, and Move for smart contract development
+• Integrating Web3.js and Ethers.js for blockchain interactions
+• Implementing secure wallet systems and KYC processes
+
+I am excited about the opportunity to work on innovative blockchain solutions at $company_name.
+
+Best regards,
+$full_name
+$phone
+LinkedIn: $linkedin

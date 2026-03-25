@@ -1,0 +1,17 @@
+Dear Hiring Manager,
+
+I am excited to apply for the $job_title position at $company_name. With my extensive experience in fintech backend development, I am confident in my ability to contribute to your team.
+
+My background includes:
+• Architecting backend systems for Nigerian financial ecosystems with wealth management, multi-currency FX wallets, and hybrid lending modules
+• Building secure payment processing systems with escrow functionality
+• Developing centralized crypto exchanges with wallet, KYC, and trade engine support
+• Implementing AES-256-CBC end-to-end encryption for secure transactions
+• Creating real-time money transfer systems with bank account verification
+
+I am impressed by $company_name's work in the fintech space and would love to bring my expertise in building secure, scalable financial systems to your team.
+
+Best regards,
+$full_name
+$phone
+LinkedIn: $linkedin

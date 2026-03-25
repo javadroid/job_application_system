@@ -1,0 +1,22 @@
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the $job_title position at $company_name.
+
+With over 3 years of experience in backend development using Node.js, Nest.js, and various database technologies, I have successfully delivered scalable fintech and marketplace platforms. My experience includes:
+
+• Building robust APIs and microservices using Node.js and Nest.js
+• Working with SQL and NoSQL databases (PostgreSQL, MongoDB)
+• Implementing CI/CD pipelines and cloud deployments
+• Developing secure payment systems and escrow solutions
+• Collaborating with cross-functional teams in agile environments
+
+I am particularly drawn to this role because $company_reason. I am confident that my technical skills and passion for building scalable solutions make me a strong candidate for your team.
+
+I have attached my resume for your review and would welcome the opportunity to discuss how I can contribute to $company_name's success.
+
+Thank you for considering my application.
+
+Best regards,
+$full_name
+$phone
+LinkedIn: $linkedin

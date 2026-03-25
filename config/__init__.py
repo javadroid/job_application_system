@@ -1,0 +1,40 @@
+"""
+Configuration module for the Job Application System
+"""
+from .user_profile import USER_PROFILE, JOB_BOARDS, SYSTEM_SETTINGS
+from .settings import (
+    DATABASE_CONFIG,
+    SCHEDULER_CONFIG,
+    JOB_SEARCH_CONFIG,
+    EMAIL_CONFIG,
+    BROWSER_CONFIG,
+    LOGGING_CONFIG,
+    DASHBOARD_CONFIG,
+    APPLICATION_TEMPLATES,
+    API_KEYS,
+    NOTIFICATION_CONFIG,
+    BASE_DIR,
+    DATA_DIR,
+    LOGS_DIR,
+    ASSETS_DIR,
+)
+
+__all__ = [
+    "USER_PROFILE",
+    "JOB_BOARDS",
+    "SYSTEM_SETTINGS",
+    "DATABASE_CONFIG",
+    "SCHEDULER_CONFIG",
+    "JOB_SEARCH_CONFIG",
+    "EMAIL_CONFIG",
+    "BROWSER_CONFIG",
+    "LOGGING_CONFIG",
+    "DASHBOARD_CONFIG",
+    "APPLICATION_TEMPLATES",
+    "API_KEYS",
+    "NOTIFICATION_CONFIG",
+    "BASE_DIR",
+    "DATA_DIR",
+    "LOGS_DIR",
+    "ASSETS_DIR",
+]
